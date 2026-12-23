@@ -88,7 +88,7 @@ Explore my repositories for selected applications, engineering experiments, and 
 
 - **LinkedIn:** [Pragati Vashishtha](https://www.linkedin.com/in/pragati-vashishtha/)
 - **Official Website:** [Bloom Ardochsho](https://bloomardochsho.in/)
-- **Personal Portfolio:** [Add your Framer Portfolio URL]
+- **Personal Portfolio:** [Framer Portfolio](https://pragati-portfolio.framer.website/)
 - **GitHub:** [@pragati-vashishtha](https://github.com/pragati-vashishtha)
 
 ---
